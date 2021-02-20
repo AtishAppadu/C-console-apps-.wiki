@@ -65,6 +65,6 @@ The Application should:
 *The student should add five limitations or useful extensions that could be added to the application*
 1. An improvement would be to have an error message when entering an invalid data without having the program crash
 2. An extension would be to have another app such as app 2 to be in the same environment so that distance converter can be an option as BMI calculator can also be an option.
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+3. Another improvement is to have a interactive interface that is with html to make it better to look at when opening the program
+4. Improvement would be to have an exit message when closing the program such as "would you like to exit the distance converter?" to make it more user friendly 
+5. 
