@@ -58,13 +58,13 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | Error | Program crashes when an invalid input has been entered |
+| 02 | Invalid unit | choice = 55 | Error Message | Error  | Program crashes when an invalid input has been entered |
+| 03 | Invalid number | choice = "miles" | Error Message | Error  | Program crashes when an invalid input has been entered |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+1. An improvement would be to have an error message when entering an invalid data without having the program crash
+2. An extension would be to have another app such as app 2 to be in the same environment so that distance converter can be an option as BMI calculator can also be an option.
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
