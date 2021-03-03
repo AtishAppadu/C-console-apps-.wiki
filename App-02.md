@@ -33,6 +33,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Testing
 ### Example Screen Shot (24 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish
+### Metric
+(https://github.com/AtishAppadu/C-console-apps-/blob/master/ConsoleAppProject/Images/App02Testingscreenshot1.jpg)
+### Imperial
+(https://github.com/AtishAppadu/C-console-apps-/blob/master/ConsoleAppProject/Images/App02Testingscreenshot2.jpg)
 1. Starting the Application
 2. Inputting values
 3. Outputting results
