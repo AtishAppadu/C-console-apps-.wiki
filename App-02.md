@@ -47,10 +47,52 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+
+### Metric
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 feet | ok |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 miles | ok |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 miles| ok |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 metres | ok|
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 miles | ok |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2 miles | ok |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 feet | ok |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 feet | ok |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1 metres | ok |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2 metres | ok |
+
+### Imperial 
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 feet | ok |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 miles | ok |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 miles| ok |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 metres | ok|
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 miles | ok |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2 miles | ok |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 feet | ok |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 feet | ok |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1 metres | ok |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2 metres | ok |
+
+
+
+
+
+
+
+
+
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Gender option could be added into the program. 
+2. Age option to be added into the program. 
+3. Reset function can be added to the program. 
+4. A Thank you message when the user inputted their data to make more user friendly. 
+5. Depending on the BMI output a Friendly Message can be added to remind to user to eat healthier or exercise just a wellbeing message.
