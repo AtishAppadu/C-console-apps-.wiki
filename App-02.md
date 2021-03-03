@@ -51,34 +51,31 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Metric
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 feet | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 miles | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 miles| ok |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 metres | ok|
-| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 miles | ok |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2 miles | ok |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 feet | ok |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 feet | ok |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1 metres | ok |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2 metres | ok |
+| 01 | Metric - Underweight | 157CM 45KG | 18 | 18 | ok |
+| 02 | Metric - Underweight | 193CM 68KG | 18 | 18 | ok |
+| 03 | Metric - Healthy | 152CM 45KG | 19 | 19 | ok |
+| 04 | Metric - Healthy | 193CM 90KG | 24 | 24 | ok |
+| 05 | Metric - Overweight| 152CM 59KG | 25 | 25 | ok|
+| 06 | Metric - Overweight| 193Cm 97KG | 26 | 26 | ok |
+| 07 | Metric - Obese | 152CM 70KG | 30 | 30 | ok |
+| 08 | Metric - Obese | 180CM 97KG | 30 | 30 | ok |
+| 09 | Metric - Extremely Obese | 152CM 93KG | 40 | 40 | ok |
+| 10 | Metric - Extremely Obese | 154CM 97KG | 40 | 40 | ok |
 
 ### Imperial 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 feet | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 miles | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 miles| ok |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 metres | ok|
-| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 miles | ok |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2 miles | ok |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 feet | ok |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 feet | ok |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1 metres | ok |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2 metres | ok |
+| 01 | Imperial - Underweight | 45KG 153CM | 18 | 18 | ok |
+| 02 | Imperial - Underweight | 68KG 193CM | 18 | 18 | ok |
+| 03 | Imperial - Healthy | 45KG 152CM | 19 | 19 | ok |
+| 04 | Imperial - Healthy | 90KG 193CM | 24 | 24 | ok |
+| 05 | Imperial - Overweight | 59KG 152CM | 25 | 25 | ok|
+| 06 | Imperial - Overweight | 97KG 193CM | 26 | 26 | ok |
+| 07 | Imperial - Obese | 70Kg 152CM | 30 | 30 | ok |
+| 08 | Imperial - Obese | 97KG 180Cm | 30 | 30 | ok |
+| 09 | Imperial - Extremely Obese | 93KG 152CM | 40 | 40 | ok |
+| 10 | Imperial - Extremely Obese | 97KG 152CM | 40| 40 | ok |
+
 
 
 
