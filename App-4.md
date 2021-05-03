@@ -24,8 +24,8 @@ The user can:-
 *to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. To be able to send friend request and to receive requests
+2. To be able to send and receive direct messages 
+3. To be able to see who has commented on the most (notification) 
+4. To have a web interface for easy navigation and interaction 
+5. To be able to block certain users and to unblock
