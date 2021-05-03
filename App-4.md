@@ -17,7 +17,7 @@ The user can:-
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram
-*to be inserted by the student*
+*https://github.com/AtishAppadu/C-console-apps-/blob/master/ConsoleAppProject/Images/SocialNetworkClassDiagram.jpg*
 ## Testing
 ### Screen Shots of Each Feature
 ### Black Box Testing
