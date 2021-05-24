@@ -27,8 +27,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. To add a Windows User Interface 
+2. To add a browser user interface 
+3. To add module detail to the system 
+4. To add assignment details to the system 
+5. To add modules in different years. 
